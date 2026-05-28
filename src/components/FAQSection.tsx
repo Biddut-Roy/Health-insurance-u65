@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: 'How do I enroll?',
-    a: 'Enrollment is simple: Call our licensed agents at (855) 234-9851. They will ask a few questions to determine eligibility, walk you through plan options, and help you enroll over the phone. The entire process typically takes less than 15 minutes.',
+    a: 'Enrollment is simple: Call our licensed agents at (908) 742-3196. They will ask a few questions to determine eligibility, walk you through plan options, and help you enroll over the phone. The entire process typically takes less than 15 minutes.',
   },
 ];
 
@@ -98,10 +98,10 @@ export default function FAQSection() {
         <div className="mt-10 text-center">
           <p className="text-sm text-gray-500">Still have questions?</p>
           <a
-            href="tel:+18552349851"
+            href="tel:+19087423196"
             className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-dark"
           >
-            Call (855) 234-9851
+            Call (908) 742-3196
             <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
             </svg>

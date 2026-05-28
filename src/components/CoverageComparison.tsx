@@ -63,7 +63,37 @@ export default function CoverageComparison() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-3">
+        <div className="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-4 sm:p-6">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-gray-700">
+            <span className="font-semibold text-primary">Eligibility:</span>
+            <span className="flex items-center gap-1">
+              <svg className="h-4 w-4 text-accent" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              Age 26–64
+            </span>
+            <span className="flex items-center gap-1">
+              <svg className="h-4 w-4 text-accent" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              Employed &gt;$30K/yr
+            </span>
+            <span className="flex items-center gap-1">
+              <svg className="h-4 w-4 text-accent" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              $150/mo Ind / $300/mo Family
+            </span>
+            <span className="flex items-center gap-1">
+              <svg className="h-4 w-4 text-red-500" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+              No Medicare/Medicaid
+            </span>
+            <span className="flex items-center gap-1">
+              <svg className="h-4 w-4 text-red-500" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+              No cancer, heart attack, or pregnant
+            </span>
+            <span className="flex items-center gap-1">
+              <svg className="h-4 w-4 text-accent" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              Start in 30 days
+            </span>
+          </div>
+        </div>
+
+        <div className="mt-6 grid gap-6 lg:grid-cols-3">
           {plans.map((plan) => (
             <div
               key={plan.name}
@@ -100,7 +130,7 @@ export default function CoverageComparison() {
               </ul>
               <div className="mt-6">
                 <a
-                  href="tel:+18552349851"
+                  href="tel:+19087423196"
                   className={`flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all ${
                     plan.highlighted
                       ? 'bg-accent text-white shadow hover:bg-accent-dark'

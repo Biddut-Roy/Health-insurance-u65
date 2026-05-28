@@ -34,8 +34,8 @@ export default function Footer() {
             <h3 className="text-sm font-semibold uppercase tracking-wider text-white">Contact</h3>
             <ul className="mt-4 space-y-2 text-sm text-gray-400">
               <li>
-                <a href="tel:+18552349851" className="transition-colors hover:text-white">
-                  (855) 234-9851
+                <a href="tel:+19087423196" className="transition-colors hover:text-white">
+                  (908) 742-3196
                 </a>
               </li>
               <li>

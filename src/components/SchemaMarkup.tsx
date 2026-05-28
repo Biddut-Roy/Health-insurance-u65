@@ -6,7 +6,7 @@ export default function SchemaMarkup() {
     url: 'https://www.healthinsuranceu65.com',
     logo: 'https://www.healthinsuranceu65.com/logo.png',
     description: 'Short-term health insurance plans for Americans aged 26-64. Affordable coverage with nationwide network access.',
-    telephone: '+18552349851',
+    telephone: '+19087423196',
     email: 'info@healthinsuranceu65.com',
     address: {
       '@type': 'PostalAddress',
@@ -22,7 +22,7 @@ export default function SchemaMarkup() {
     },
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: '+18552349851',
+      telephone: '+19087423196',
       contactType: 'customer service',
       hoursAvailable: [
         { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '20:00' },

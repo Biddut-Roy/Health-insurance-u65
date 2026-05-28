@@ -1,7 +1,7 @@
 const qualifyingItems = [
   { text: 'Age 26–64', icon: true },
   { text: 'Employed with income over $30,000/year', icon: true },
-  { text: 'Looking for affordable private insurance', icon: true },
+  { text: 'Can afford $150/month individual or $300/month family', icon: true },
   { text: 'Need plan activation within 30 days', icon: true },
   { text: 'Speak English as primary language', icon: true },
   { text: 'US resident (excl. MA, ME, NH, VT, WA)', icon: true },
@@ -69,7 +69,7 @@ export default function QualificationChecklist() {
 
         <div className="mt-10 text-center">
           <a
-            href="tel:+18552349851"
+            href="tel:+19087423196"
             className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 text-base font-bold text-white shadow-lg transition-all hover:bg-primary-dark hover:shadow-xl"
           >
             <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" aria-hidden="true">

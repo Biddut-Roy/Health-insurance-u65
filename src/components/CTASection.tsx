@@ -16,7 +16,7 @@ export default function CTASection({ variant = 'primary', title, subtitle }: CTA
         )}
         <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
-            href="tel:+18552349851"
+            href="tel:+19087423196"
             className={`inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-bold shadow-lg transition-all hover:shadow-xl sm:w-auto ${
               isAccent
                 ? 'bg-white text-accent-dark hover:bg-gray-100'

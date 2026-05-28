@@ -27,7 +27,7 @@ export default function StickyMobileCTA() {
           <p className="text-sm font-bold text-gray-900">Get Your Free Quote Today</p>
         </div>
         <a
-          href="tel:+18552349851"
+          href="tel:+19087423196"
           className="inline-flex animate-pulse-ring items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-bold text-white shadow-md transition-all hover:bg-accent-dark"
           aria-label="Call now for a free quote"
         >
